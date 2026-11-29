@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopSphere · e‑commerce</title>
+  <!-- Font Awesome 6 (free) for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <!-- STICKY HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Shop<span>Sphere</span></a>
+      <div class="search-wrapper">
+        <input type="text" placeholder="Search products, brands, categories...">
+        <button class="search-btn"><i class="fas fa-search"></i> Search</button>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="#"><i class="fas fa-th-large"></i> Categories</a></li>
+        <li><a href="#"><i class="fas fa-star"></i> New Arrivals</a></li>
+        <li><a href="#"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-badge">2</span></a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO BANNER -->
+    <section class="hero">
+      <h1>Fresh styles.<br>Hot deals. Zero stress.</h1>
+      <p>Up to 40% off on new season essentials — only this week.</p>
+      <a href="#" class="btn-primary">Shop Now <i class="fas fa-arrow-right" style="margin-left: 8px;"></i></a>
+    </section>
+
+    <div class="container">
+      <!-- SHOP BY CATEGORY -->
+      <h2 class="section-title">Shop by category</h2>
+      <div class="grid-4">
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="fas fa-microchip"></i></div>
+          <h3>Electronics</h3>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="fas fa-tshirt"></i></div>
+          <h3>Fashion</h3>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="fas fa-couch"></i></div>
+          <h3>Home & Living</h3>
+        </a>
+        <a href="#" class="category-card">
+          <div class="category-icon"><i class="fas fa-shoe-prints"></i></div>
+          <h3>Footwear</h3>
+        </a>
+      </div>
+
+      <!-- NEW ARRIVALS (4 cards, NEW corner badge) -->
+      <h2 class="section-title">New arrivals</h2>
+      <div class="grid-4">
+        <!-- product 1 -->
+        <div class="product-card">
+          <div class="corner-badge new-badge">NEW</div>
+          <div class="product-image"><i class="fas fa-headphones"></i></div>
+          <div class="product-info">
+            <div class="product-name">Nova Wireless Headphones</div>
+            <div class="price-block">
+              <span class="current-price">$79.99</span>
+            </div>
+          </div>
+        </div>
+        <!-- product 2 -->
+        <div class="product-card">
+          <div class="corner-badge new-badge">NEW</div>
+          <div class="product-image"><i class="fas fa-tshirt"></i></div>
+          <div class="product-info">
+            <div class="product-name">Oversized Cotton Tee</div>
+            <div class="price-block">
+              <span class="current-price">$24.99</span>
+            </div>
+          </div>
+        </div>
+        <!-- product 3 -->
+        <div class="product-card">
+          <div class="corner-badge new-badge">NEW</div>
+          <div class="product-image"><i class="fas fa-laptop"></i></div>
+          <div class="product-info">
+            <div class="product-name">UltraSlim Laptop Sleeve</div>
+            <div class="price-block">
+              <span class="current-price">$34.50</span>
+            </div>
+          </div>
+        </div>
+        <!-- product 4 -->
+        <div class="product-card">
+          <div class="corner-badge new-badge">NEW</div>
+          <div class="product-image"><i class="fas fa-watch"></i></div>
+          <div class="product-info">
+            <div class="product-name">Smart Watch Series 7</div>
+            <div class="price-block">
+              <span class="current-price">$149.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BEST DEALS (4 cards, 20% off badge, strikethrough + sale price) -->
+      <h2 class="section-title">Best deals</h2>
+      <div class="grid-4">
+        <!-- deal 1 -->
+        <div class="product-card">
+          <div class="corner-badge discount-badge">20% OFF</div>
+          <div class="product-image"><i class="fas fa-tablet-alt"></i></div>
+          <div class="product-info">
+            <div class="product-name">Pro Tablet 10.9"</div>
+            <div class="price-block">
+              <span class="current-price">$199.99</span>
+              <del class="old-price">$249.99</del>
+            </div>
+          </div>
+        </div>
+        <!-- deal 2 -->
+        <div class="product-card">
+          <div class="corner-badge discount-badge">20% OFF</div>
+          <div class="product-image"><i class="fas fa-shoe-prints"></i></div>
+          <div class="product-info">
+            <div class="product-name">Running Sneakers Air</div>
+            <div class="price-block">
+              <span class="current-price">$71.99</span>
+              <del class="old-price">$89.99</del>
+            </div>
+          </div>
+        </div>
+        <!-- deal 3 -->
+        <div class="product-card">
+          <div class="corner-badge discount-badge">20% OFF</div>
+          <div class="product-image"><i class="fas fa-clock"></i></div>
+          <div class="product-info">
+            <div class="product-name">Minimalist Leather Watch</div>
+            <div class="price-block">
+              <span class="current-price">$55.20</span>
+              <del class="old-price">$69.00</del>
+            </div>
+          </div>
+        </div>
+        <!-- deal 4 -->
+        <div class="product-card">
+          <div class="corner-badge discount-badge">20% OFF</div>
+          <div class="product-image"><i class="fas fa-couch"></i></div>
+          <div class="product-info">
+            <div class="product-name">Lounge Chair Nordic</div>
+            <div class="price-block">
+              <span class="current-price">$199.20</span>
+              <del class="old-price">$249.00</del>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> <!-- end container -->
+
+    <!-- PROMO STRIP (full width but constrained) -->
+    <div class="promo-strip">
+      <i class="fas fa-tag"></i>
+      <span class="promo-text">Use code</span>
+      <span class="promo-code">FIRST10</span>
+      <span class="promo-text">for extra 10% off your first order</span>
+      <div class="small-note">*valid on first purchase, min. order $50</div>
+    </div>
+
+    <!-- FOOTER (3 columns) -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- brand info -->
+          <div>
+            <h4>ShopSphere</h4>
+            <p>Curated essentials for modern living. We bring you the best in electronics, fashion, home and footwear — all in one place.</p>
+            <p><i class="fas fa-map-pin" style="margin-right: 8px;"></i> 123 Commerce Ave, NY</p>
+          </div>
+          <!-- quick links -->
+          <div>
+            <h4>Quick links</h4>
+            <ul class="footer-links">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Categories</a></li>
+              <li><a href="#">New Arrivals</a></li>
+              <li><a href="#">Cart</a></li>
+              <li><a href="#">Track order</a></li>
+              <li><a href="#">Return policy</a></li>
+            </ul>
+          </div>
+          <!-- newsletter -->
+          <div>
+            <h4>Stay in the loop</h4>
+            <p>Get 10% off your first order and exclusive updates.</p>
+            <form class="newsletter-form" action="#" onsubmit="return false;">
+              <input type="email" placeholder="Your email address" required>
+              <button type="submit">Subscribe</button>
+            </form>
+            <p style="margin-top: 16px; font-size: 0.85rem; opacity: 0.6;">By subscribing you agree to our terms.</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 ShopSphere — all rights reserved. Demo interface, no real transactions.</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
