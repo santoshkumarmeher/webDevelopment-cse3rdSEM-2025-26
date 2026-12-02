@@ -10,8 +10,11 @@ function multiply(a, b) {
     return a * b;
 }
 
-module.exports = {
-    add,
-    subtract,
-    multiply
-};
+// module.exports = {
+//     add,
+//     subtract,
+//     multiply
+// };
+
+// export default add;
+export {add,subtract,multiply};
